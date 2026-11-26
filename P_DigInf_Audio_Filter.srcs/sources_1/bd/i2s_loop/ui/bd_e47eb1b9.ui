@@ -1,0 +1,51 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-157,3",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 5 -x 1550 -y 490 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 5 -x 1550 -y 510 -defaultsOSRD
+preplace port port-id_adc_lrclk_ext -pg 1 -lvl 5 -x 1550 -y 430 -defaultsOSRD
+preplace port port-id_adc_bclk_ext -pg 1 -lvl 5 -x 1550 -y 410 -defaultsOSRD
+preplace port port-id_adc_sdata_ext -pg 1 -lvl 0 -x 0 -y 330 -defaultsOSRD
+preplace port port-id_dac_sdata_ext -pg 1 -lvl 5 -x 1550 -y 360 -defaultsOSRD
+preplace port port-id_dac_lrclk_ext -pg 1 -lvl 5 -x 1550 -y 320 -defaultsOSRD
+preplace port port-id_dac_bclk_ext -pg 1 -lvl 5 -x 1550 -y 340 -defaultsOSRD
+preplace port port-id_adc_mclk_ext -pg 1 -lvl 5 -x 1550 -y 450 -defaultsOSRD
+preplace port port-id_dac_mclk_ext -pg 1 -lvl 5 -x 1550 -y 470 -defaultsOSRD
+preplace inst i2s_transmitter_0 -pg 1 -lvl 4 -x 1363 -y 330 -defaultsOSRD
+preplace inst i2s_receiver_0 -pg 1 -lvl 3 -x 960 -y 130 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 240 -y 610 -defaultsOSRD
+preplace inst clk_wiz_1 -pg 1 -lvl 3 -x 960 -y 710 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 240 -y 160 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 630 -y 250 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 4 -x 1363 -y 640 -defaultsOSRD
+preplace netloc clk_wiz_1_clk_out1 1 0 5 30 260 490 330 790 300 1213 460 1520J
+preplace netloc i2s_receiver_0_lrclk_out 1 3 2 NJ 140 1520J
+preplace netloc i2s_receiver_0_sclk_out 1 3 2 NJ 160 1510J
+preplace netloc i2s_transmitter_0_lrclk_out 1 4 1 NJ 320
+preplace netloc i2s_transmitter_0_sclk_out 1 4 1 NJ 340
+preplace netloc i2s_transmitter_0_sdata_0_out 1 4 1 NJ 360
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 3 480 340 800 320 1223
+preplace netloc proc_sys_reset_0_peripheral_reset 1 1 3 NJ 160 780 360 NJ
+preplace netloc processing_system7_0_FCLK_CLK1 1 1 2 NJ 710 NJ
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 20 60 450
+preplace netloc sdata_0_in_0_1 1 0 3 NJ 330 460J 350 810J
+preplace netloc axi_smc_M00_AXI 1 2 1 770 60n
+preplace netloc axi_smc_M01_AXI 1 2 2 N 260 NJ
+preplace netloc i2s_receiver_0_m_axis_aud 1 3 1 1203 100n
+preplace netloc processing_system7_0_DDR 1 1 4 NJ 490 NJ 490 NJ 490 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 4 NJ 510 NJ 510 NJ 510 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 470 230n
+levelinfo -pg 1 0 240 630 960 1363 1550
+pagesize -pg 1 -db -bbox -sgen -150 0 1700 790
+"
+}
+{
+   "da_axi4_cnt":"6",
+   "da_board_cnt":"6",
+   "da_clkrst_cnt":"14",
+   "da_ps7_cnt":"2"
+}
