@@ -9,8 +9,8 @@ from pathlib import Path
 
 
 class Config:
-    XSDB_PATH = r"c:\Xilinx\Vivado\2024.2\bin\xsdb.bat"
-    #XSDB_PATH = r"/tools/Xilinx/Vivado/2024.2/bin/xsdb"
+    #XSDB_PATH = r"c:\Xilinx\Vivado\2024.2\bin\xsdb.bat"
+    XSDB_PATH = r"/tools/Xilinx/Vivado/2024.2/bin/xsdb"
     PROJECT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 
